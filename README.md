@@ -8,7 +8,7 @@ megaevoluciones, formas regionales, misiones secundarias y varios modos de dific
 
 La traducción está hecha sobre la **versión 2.1.1.1** del hack.
 
-> **Versión 1.34.** Dos parches: con **ZA Megas** o sin él (Unbound oficial). Rangos delante del equipo villano («Recluta Luz Aniq.», «Recluta Sombras», «Secuaz Emboar Negro»…) y artículos que faltaban en nombres de lugar («¡Busca en el Almacén de Vivill…!», «las Ruinas del Vacío»).
+> **Versión 1.35.** Dos parches: con **ZA Megas** o sin él (Unbound oficial). Registro de misiones (textos que cabían mal en la caja, pestañas «Activas» y «Premios»), signos «¡¿…?!» unificados en todo el juego, saltos de línea de varios diálogos y el rótulo «EQUIPO RIVAL».
 > Desde la 1.24: los Pokémon recuperan su artículo en los diálogos (Criador, iniciales de Teselia…) y se recolocan unos 80 textos cortados con palabras sueltas al final de página.
 > Desde la 1.07: arregla 9 misiones del Registro de misiones cuyo «Restantes: N» se cortaba (carteles de consejos, nidos, Vivillon, esmeraldas ardientes…) y el texto de la pantalla de derrota, que perdía la primera línea («X corrió al Centro Pokémon…», «Has perdido contra…»).
 > Desde la 1.06: los textos de la tablilla de la Cueva Carámbano («La tablilla que ves aquí…» ya no sale con «is», y la frase del Conversor Braille se ve entera), textos que se cortaban con nombres largos (Restau. Todo, rachas de la Mina, la Torre y el Circo) y premios de misiones que seguían en inglés.
@@ -44,9 +44,9 @@ La traducción está hecha sobre la **versión 2.1.1.1** del hack.
      se quedará en blanco o se colgará. Rom Patcher JS enseña el CRC32 de tu ROM antes de parchear.
 2. Elige uno de los dos parches de la [última versión](https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/latest) y aplícalo directamente
    a esa ROM con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (desde el navegador) o con Floating IPS (Flips):
-   - `Unbound_ES_v1.34.bps`: con **ZA Megas**, el parche de fans de Alphapenguin42 con las megaevoluciones de
-     Leyendas Pokémon: Z-A. ROM resultante: **CRC32 `7AAF110A`**.
-   - `Unbound_ES_v1.34_sinZA.bps`: Pokémon Unbound oficial, sin ZA Megas. ROM resultante: **CRC32 `A7FC8EBF`**.
+   - `Unbound_ES_v1.35.bps`: con **ZA Megas**, el parche de fans de Alphapenguin42 con las megaevoluciones de
+     Leyendas Pokémon: Z-A. ROM resultante: **CRC32 `655A4F3A`**.
+   - `Unbound_ES_v1.35_sinZA.bps`: Pokémon Unbound oficial, sin ZA Megas. ROM resultante: **CRC32 `1F3F837F`**.
 
    ZA Megas no es una actualización oficial de Skeli. Si algún día sale una versión oficial nueva, una partida con
    megapiedras de ZA podría no pasar tal cual a ella. Si prefieres no arriesgarte, usa el parche sin ZA.
@@ -120,7 +120,7 @@ forms, side quests and several difficulty modes.
 
 The translation is based on **version 2.1.1.1** of the hack.
 
-> **Version 1.34.** Two patches: with **ZA Megas** or without it (official Unbound). Ranks placed before the villain team name («Recluta Luz Aniq.», «Recluta Sombras», «Secuaz Emboar Negro»…) and missing articles in place names («¡Busca en el Almacén de Vivill…!», «las Ruinas del Vacío»).
+> **Version 1.35.** Two patches: with **ZA Megas** or without it (official Unbound). Quest log (texts that did not fit the box, «Activas» and «Premios» tabs), «¡¿…?!» marks unified across the game, line breaks of several dialogues and the «EQUIPO RIVAL» label.
 > Since 1.24: Pokémon names get their article back in dialogues (Breeder, Unova starters…) and about 80 cut-off texts with stray words at the end of a page are re-flowed.
 > Since 1.07: fixes 9 quest-log entries whose «Restantes: N» was cut off and the defeat screen text that lost its first line.
 > Since 1.06: two patches: with **ZA Megas** or without it (official Unbound). Fixes the Icicle Cave tablet texts (no more English «is», and the Braille Converter line is no longer cut), texts that were cut with long names (Full Restore gift, Battle Mine/Tower/Circus streaks) and quest rewards that were still in English.
@@ -155,9 +155,9 @@ The translation is based on **version 2.1.1.1** of the hack.
      game will show a white screen or crash. Rom Patcher JS shows your ROM's CRC32 before patching.
 2. Pick one of the two patches from the [latest release](https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/latest) and apply it directly
    to that ROM with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in the browser) or with Floating IPS (Flips):
-   - `Unbound_ES_v1.34.bps`: with **ZA Megas**, Alphapenguin42's fan patch with the Mega Evolutions from Pokémon
-     Legends: Z-A. Resulting ROM: **CRC32 `7AAF110A`**.
-   - `Unbound_ES_v1.34_sinZA.bps`: official Pokémon Unbound, without ZA Megas. Resulting ROM: **CRC32 `A7FC8EBF`**.
+   - `Unbound_ES_v1.35.bps`: with **ZA Megas**, Alphapenguin42's fan patch with the Mega Evolutions from Pokémon
+     Legends: Z-A. Resulting ROM: **CRC32 `655A4F3A`**.
+   - `Unbound_ES_v1.35_sinZA.bps`: official Pokémon Unbound, without ZA Megas. Resulting ROM: **CRC32 `1F3F837F`**.
 
    ZA Megas is not an official update by Skeli. If a new official version comes out, a save with ZA Mega Stones
    might not carry over as is. If you'd rather not risk it, use the patch without ZA.
